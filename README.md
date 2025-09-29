@@ -61,16 +61,6 @@ npm run dev
 
 ---
 
-## 🌐 Despliegue
-
-La app se encuentra desplegada en **Netlify**. 
-
----
-
-https://estudio-juridico-app.netlify.app/
-
----
-
 ## ✅ Funcionalidades principales
 
 * Registro e inicio de sesión (Supabase Auth)
